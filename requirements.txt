@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+requests
+python-dotenv
+celery
+redis
+python-multipart
+pydantic
